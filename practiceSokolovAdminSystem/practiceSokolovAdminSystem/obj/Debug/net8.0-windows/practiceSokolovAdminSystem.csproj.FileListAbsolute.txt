@@ -1,0 +1,10 @@
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.csproj.AssemblyReference.cache
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem_MarkupCompile.cache
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.g.resources
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.AssemblyInfoInputs.cache
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.AssemblyInfo.cs
+C:\Users\AGAFONTYA\Desktop\practiceSokolovAdminSystem\practiceSokolovAdminSystem\obj\Debug\net8.0-windows\practiceSokolovAdminSystem.csproj.CoreCompileInputs.cache
